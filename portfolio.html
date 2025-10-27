@@ -1,0 +1,545 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portfolio - EditKaro.in | Professional Video Editing Showcase</title>
+    <meta
+      name="description"
+      content="Explore EditKaro.in's professional video editing portfolio featuring short-form content, documentaries, gaming edits, commercials, and more."
+    />
+    <link rel="stylesheet" href="style.css" />
+    <link
+      rel="stylesheet"
+      href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"
+    />
+  </head>
+  <body>
+    <!-- Navigation -->
+    <nav class="navbar">
+      <div class="container">
+        <div class="nav-brand">
+          <div class="logo">EK</div>
+          <div>
+            <h1>EditKaro.in</h1>
+            <p>Video Editing • Social Media Marketing</p>
+          </div>
+        </div>
+        <ul class="nav-links">
+          <li><a href="index.html">Home</a></li>
+          <li><a href="portfolio.html" class="active">Portfolio</a></li>
+          <li><a href="about.html">About Us</a></li>
+          <li><a href="contact.html">Contact</a></li>
+        </ul>
+        <div class="nav-toggle">
+          <span></span>
+          <span></span>
+          <span></span>
+        </div>
+      </div>
+    </nav>
+
+    <!-- Portfolio Hero -->
+    <section class="portfolio-hero">
+      <div class="container">
+        <div class="hero-content">
+          <h1>Our <span class="gradient-text">Creative</span> Portfolio</h1>
+          <p>
+            Explore our diverse range of video editing projects across different
+            genres and styles. Each piece tells a unique story.
+          </p>
+          <div class="portfolio-stats">
+            <div class="stat">
+              <h3>50+</h3>
+              <p>Projects Completed</p>
+            </div>
+            <div class="stat">
+              <h3>9</h3>
+              <p>Video Categories</p>
+            </div>
+            <div class="stat">
+              <h3>100%</h3>
+              <p>Client Satisfaction</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Filters -->
+    <section class="portfolio-filters">
+      <div class="container">
+        <div class="filter-buttons">
+          <button class="filter-btn active" data-filter="all">All Work</button>
+          <button class="filter-btn" data-filter="short">Short-form</button>
+          <button class="filter-btn" data-filter="long">Long-form</button>
+          <button class="filter-btn" data-filter="gaming">Gaming</button>
+          <button class="filter-btn" data-filter="football">Football</button>
+          <button class="filter-btn" data-filter="ecom">eCommerce</button>
+          <button class="filter-btn" data-filter="doc">Documentary</button>
+          <button class="filter-btn" data-filter="grading">Color Grade</button>
+          <button class="filter-btn" data-filter="anime">Anime</button>
+          <button class="filter-btn" data-filter="ads">Ads</button>
+        </div>
+        <div class="search-box">
+          <i class="fas fa-search"></i>
+          <input
+            type="text"
+            id="portfolioSearch"
+            placeholder="Search projects..."
+          />
+        </div>
+      </div>
+    </section>
+
+    <!-- Portfolio Grid -->
+    <section class="portfolio-grid-section">
+      <div class="container">
+        <div id="portfolioGrid" class="portfolio-grid">
+          <!-- Your existing video cards with enhanced styling -->
+          <article
+            class="portfolio-card"
+            data-category="short"
+            data-title="Reel: Street Fashion"
+          >
+            <div class="card-thumb">
+              <video muted loop playsinline preload="metadata">
+                <source
+                  src="Videos/Short_form/Street_style.mp4"
+                  type="video/mp4"
+                />
+              </video>
+              <div class="card-overlay">
+                <button class="play-btn">
+                  <i class="fas fa-play"></i>
+                </button>
+                <div class="card-actions">
+                  <button class="action-btn">
+                    <i class="fas fa-expand"></i>
+                  </button>
+                  <button class="action-btn">
+                    <i class="fas fa-download"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="card-tag">Short Form</div>
+            </div>
+            <div class="card-content">
+              <h3>Reel: Street Fashion</h3>
+              <p>
+                Dynamic short-form content for social media showcasing urban
+                fashion trends.
+              </p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i> 0:25</span>
+                <span><i class="fas fa-calendar"></i> Jan 2024</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="portfolio-card"
+            data-category="long"
+            data-title="Documentary: River Stories"
+          >
+            <div class="card-thumb">
+              <video muted loop playsinline preload="metadata">
+                <source src="Videos/Long_form/River.mp4" type="video/mp4" />
+              </video>
+              <div class="card-overlay">
+                <button class="play-btn">
+                  <i class="fas fa-play"></i>
+                </button>
+                <div class="card-actions">
+                  <button class="action-btn">
+                    <i class="fas fa-expand"></i>
+                  </button>
+                  <button class="action-btn">
+                    <i class="fas fa-download"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="card-tag">Long Form</div>
+            </div>
+            <div class="card-content">
+              <h3>Documentary: River Stories</h3>
+              <p>
+                Captivating long-form documentary exploring river ecosystems and
+                communities.
+              </p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i> 12:34</span>
+                <span><i class="fas fa-calendar"></i> Dec 2023</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="portfolio-card"
+            data-category="gaming"
+            data-title="Gaming Montage: Victory Royale"
+          >
+            <div class="card-thumb">
+              <video muted loop playsinline preload="metadata">
+                <source src="Videos/Gaming/Gaming1.mp4" type="video/mp4" />
+              </video>
+              <div class="card-overlay">
+                <button class="play-btn">
+                  <i class="fas fa-play"></i>
+                </button>
+                <div class="card-actions">
+                  <button class="action-btn">
+                    <i class="fas fa-expand"></i>
+                  </button>
+                  <button class="action-btn">
+                    <i class="fas fa-download"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="card-tag">Gaming</div>
+            </div>
+            <div class="card-content">
+              <h3>Gaming Montage: Victory Royale</h3>
+              <p>
+                High-energy gaming montage featuring epic moments and smooth
+                transitions.
+              </p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i> 1:12</span>
+                <span><i class="fas fa-calendar"></i> Feb 2024</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="portfolio-card"
+            data-category="football"
+            data-title="Football Edit: Goal Celebration"
+          >
+            <div class="card-thumb">
+              <video muted loop playsinline preload="metadata">
+                <source src="Videos/Football/Football.mp4" type="video/mp4" />
+              </video>
+              <div class="card-overlay">
+                <button class="play-btn">
+                  <i class="fas fa-play"></i>
+                </button>
+                <div class="card-actions">
+                  <button class="action-btn">
+                    <i class="fas fa-expand"></i>
+                  </button>
+                  <button class="action-btn">
+                    <i class="fas fa-download"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="card-tag">Football</div>
+            </div>
+            <div class="card-content">
+              <h3>Football Edit: Goal Celebration</h3>
+              <p>
+                Dynamic football highlights with cinematic editing and emotional
+                storytelling.
+              </p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i> 0:45</span>
+                <span><i class="fas fa-calendar"></i> Jan 2024</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="portfolio-card"
+            data-category="ecom"
+            data-title="Ad: Wix eCommerce"
+          >
+            <div class="card-thumb">
+              <video muted loop playsinline preload="metadata">
+                <source
+                  src="Videos/eCommerce/Wix eCommerce.mp4"
+                  type="video/mp4"
+                />
+              </video>
+              <div class="card-overlay">
+                <button class="play-btn">
+                  <i class="fas fa-play"></i>
+                </button>
+                <div class="card-actions">
+                  <button class="action-btn">
+                    <i class="fas fa-expand"></i>
+                  </button>
+                  <button class="action-btn">
+                    <i class="fas fa-download"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="card-tag">eCommerce</div>
+            </div>
+            <div class="card-content">
+              <h3>Ad: Wix eCommerce</h3>
+              <p>
+                Professional eCommerce advertisement showcasing product features
+                and benefits.
+              </p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i> 0:30</span>
+                <span><i class="fas fa-calendar"></i> Mar 2024</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="portfolio-card"
+            data-category="doc"
+            data-title="Mini Doc: The Last Craftsman"
+          >
+            <div class="card-thumb">
+              <video muted loop playsinline preload="metadata">
+                <source
+                  src="Videos/Documentary/The Last Craftsman.mp4"
+                  type="video/mp4"
+                />
+              </video>
+              <div class="card-overlay">
+                <button class="play-btn">
+                  <i class="fas fa-play"></i>
+                </button>
+                <div class="card-actions">
+                  <button class="action-btn">
+                    <i class="fas fa-expand"></i>
+                  </button>
+                  <button class="action-btn">
+                    <i class="fas fa-download"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="card-tag">Documentary</div>
+            </div>
+            <div class="card-content">
+              <h3>Mini Doc: The Last Craftsman</h3>
+              <p>
+                Intimate documentary portrait of traditional craftsmanship in
+                modern times.
+              </p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i> 6:08</span>
+                <span><i class="fas fa-calendar"></i> Nov 2023</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="portfolio-card"
+            data-category="grading"
+            data-title="Color Grading Showcase"
+          >
+            <div class="card-thumb">
+              <video muted loop playsinline preload="metadata">
+                <source
+                  src="Videos/Color_Grade/Color_Grading.mp4"
+                  type="video/mp4"
+                />
+              </video>
+              <div class="card-overlay">
+                <button class="play-btn">
+                  <i class="fas fa-play"></i>
+                </button>
+                <div class="card-actions">
+                  <button class="action-btn">
+                    <i class="fas fa-expand"></i>
+                  </button>
+                  <button class="action-btn">
+                    <i class="fas fa-download"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="card-tag">Color Grade</div>
+            </div>
+            <div class="card-content">
+              <h3>Color Grading Showcase</h3>
+              <p>
+                Professional color grading transforming raw footage into
+                cinematic masterpieces.
+              </p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i> 0:40</span>
+                <span><i class="fas fa-calendar"></i> Feb 2024</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="portfolio-card"
+            data-category="anime"
+            data-title="Anime Edit: Speed Lines"
+          >
+            <div class="card-thumb">
+              <video muted loop playsinline preload="metadata">
+                <source src="Videos/Anime/Anime.mp4" type="video/mp4" />
+              </video>
+              <div class="card-overlay">
+                <button class="play-btn">
+                  <i class="fas fa-play"></i>
+                </button>
+                <div class="card-actions">
+                  <button class="action-btn">
+                    <i class="fas fa-expand"></i>
+                  </button>
+                  <button class="action-btn">
+                    <i class="fas fa-download"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="card-tag">Anime</div>
+            </div>
+            <div class="card-content">
+              <h3>Anime Edit: Speed Lines</h3>
+              <p>
+                Dynamic anime-style editing with speed effects and vibrant color
+                palettes.
+              </p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i> 0:36</span>
+                <span><i class="fas fa-calendar"></i> Jan 2024</span>
+              </div>
+            </div>
+          </article>
+
+          <article
+            class="portfolio-card"
+            data-category="ads"
+            data-title="Ad: Summer Sale Blast"
+          >
+            <div class="card-thumb">
+              <video muted loop playsinline preload="metadata">
+                <source src="Videos/Ads/Sales_Ads.mp4" type="video/mp4" />
+              </video>
+              <div class="card-overlay">
+                <button class="play-btn">
+                  <i class="fas fa-play"></i>
+                </button>
+                <div class="card-actions">
+                  <button class="action-btn">
+                    <i class="fas fa-expand"></i>
+                  </button>
+                  <button class="action-btn">
+                    <i class="fas fa-download"></i>
+                  </button>
+                </div>
+              </div>
+              <div class="card-tag">Ads</div>
+            </div>
+            <div class="card-content">
+              <h3>Ad: Summer Sale Blast</h3>
+              <p>
+                Energetic summer sale advertisement with compelling
+                calls-to-action.
+              </p>
+              <div class="card-meta">
+                <span><i class="fas fa-clock"></i> 0:20</span>
+                <span><i class="fas fa-calendar"></i> Mar 2024</span>
+              </div>
+            </div>
+          </article>
+        </div>
+
+        <div id="noResults" class="no-results" style="display: none">
+          <i class="fas fa-search"></i>
+          <h3>No projects found</h3>
+          <p>Try adjusting your filters or search terms</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- CTA Section -->
+    <section class="portfolio-cta">
+      <div class="container">
+        <div class="cta-content">
+          <h2>Ready to Create Something Amazing?</h2>
+          <p>
+            Let's discuss your project and bring your vision to life with
+            professional video editing.
+          </p>
+          <div class="cta-buttons">
+            <a href="contact.html" class="btn btn-primary"
+              >Start Your Project</a
+            >
+            <a href="about.html" class="btn btn-secondary">Learn About Us</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Footer -->
+    <footer class="footer">
+      <div class="container">
+        <div class="footer-content">
+          <div class="footer-brand">
+            <div class="logo">EK</div>
+            <div>
+              <h3>EditKaro.in</h3>
+              <p>Transforming ideas into visual masterpieces</p>
+            </div>
+          </div>
+          <div class="footer-links">
+            <div class="footer-column">
+              <h4>Quick Links</h4>
+              <ul>
+                <li><a href="index.html">Home</a></li>
+                <li><a href="portfolio.html">Portfolio</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4>Services</h4>
+              <ul>
+                <li>
+                  <a href="portfolio.html?filter=short">Short-form Videos</a>
+                </li>
+                <li>
+                  <a href="portfolio.html?filter=long">Long-form Content</a>
+                </li>
+                <li><a href="portfolio.html?filter=ads">Advertising</a></li>
+                <li>
+                  <a href="portfolio.html?filter=grading">Color Grading</a>
+                </li>
+              </ul>
+            </div>
+            <div class="footer-column">
+              <h4>Connect</h4>
+              <div class="social-links">
+                <a href="#"><i class="fab fa-instagram"></i></a>
+                <a href="#"><i class="fab fa-youtube"></i></a>
+                <a href="#"><i class="fab fa-linkedin"></i></a>
+                <a href="#"><i class="fab fa-whatsapp"></i></a>
+              </div>
+            </div>
+          </div>
+        </div>
+        <div class="footer-bottom">
+          <p>&copy; 2024 EditKaro.in. All rights reserved.</p>
+        </div>
+      </div>
+    </footer>
+
+    <!-- Video Modal -->
+    <div id="videoModal" class="video-modal">
+      <div class="modal-content">
+        <button class="modal-close">
+          <i class="fas fa-times"></i>
+        </button>
+        <video id="modalVideo" controls>
+          <source src="" type="video/mp4" />
+        </video>
+        <div class="video-info">
+          <h3 id="videoTitle"></h3>
+          <p id="videoDescription"></p>
+        </div>
+      </div>
+    </div>
+
+    <script src="script.js"></script>
+    <script src="portfolio.js"></script>
+  </body>
+</html>
